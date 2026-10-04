@@ -101,4 +101,4 @@ Use the Wiki navigation to explore:
 - [Test Reports](Test-Reports)
 - [Troubleshooting](Troubleshooting)
 - [Interview Guide](Interview-Guide)
-- [Future Enhancements](Future-Enhancements)o the Cloudops-framework wiki!
+- [Future Enhancements](Future-Enhancements) of the Cloudops-framework wiki!
