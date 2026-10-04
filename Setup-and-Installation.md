@@ -13,4 +13,4 @@ Install:
 
 ```bash
 git clone <repository-url>
-cd CloudOps-SDET-Framework
+cd CloudOps-Framework
